@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Scuba Detector</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <video id="video" playsinline muted></video>
+      <canvas id="canvas"></canvas>
+      <img id="reaction-gif" src="assets/reaction.gif" alt="reaction" />
+    </div>
+
+    <div id="start-screen">
+      <h1>Scuba Detector</h1>
+      <p>Pinch your nose and wave your other hand at the camera.</p>
+      <button id="start-btn">Start Camera</button>
+      <p id="status-text"></p>
+    </div>
+  </div>
+
+  <audio id="reaction-audio" src="assets/scuba_audio.mp3" loop preload="auto"></audio>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
